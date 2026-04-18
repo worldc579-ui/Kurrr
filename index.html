@@ -102,7 +102,26 @@
             <div class="card" style="padding: 15px;"><img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=600" style="width:100%; height:250px; object-fit:cover; border-radius:10px;"><h3 class="gold-text">Verde Restaurant</h3><a href="https://my-site-rjiu3i1q-worldc579.wix-vibe-site.com/" target="_blank" class="btn btn-gold" style="display:block; text-align:center; font-size: 11px;">Live Preview</a></div>
         </div>
     </section>
-
+<section id="contact-page">
+    <h2 class="gold-text">Start Project</h2>
+    <div class="form-container">
+        <form name="VeltroContact" method="POST" data-netlify="true">
+            <input type="hidden" name="form-name" value="VeltroContact">
+            
+            <input type="text" name="name" placeholder="Full Name" required>
+            <input type="email" name="email" placeholder="Email Address" required>
+            <input type="text" name="country" placeholder="Country" required>
+            <select name="plan" required>
+                <option value="Basic">Basic Plan ($75)</option>
+                <option value="Medium">Medium Plan ($150)</option>
+                <option value="Elite">Elite Plan ($300)</option>
+            </select>
+            <textarea name="message" rows="4" placeholder="Briefly describe your project..." required></textarea>
+            <button type="submit" class="btn btn-gold" style="width: 100%; margin: 0;">SUBMIT</button>
+        </form>
+    </div>
+</section>
+    
     <section id="pricing">
         <h2 class="gold-text" style="font-size: 35px;">Pricing Plans</h2>
         <div class="grid">
@@ -112,19 +131,7 @@
         </div>
     </section>
 
-    <section id="contact-page">
-        <h2 class="gold-text">Start Project</h2>
-        <div class="form-container">
-            <form action="https://formspree.io/f/mojydgjd" method="POST">
-                <input type="text" name="name" placeholder="Full Name" required>
-                <input type="email" name="email" placeholder="Email Address" required>
-                <input type="text" name="country" placeholder="Country" required>
-                <select name="plan" required><option value="Basic">Basic Plan ($75)</option><option value="Medium">Medium Plan ($150)</option><option value="Elite">Elite Plan ($300)</option></select>
-                <textarea name="message" rows="4" placeholder="Briefly describe your project..." required></textarea>
-                <button type="submit" class="btn btn-gold" style="width: 100%; margin: 0;">SUBMIT</button>
-            </form>
-        </div>
-    </section>
+    
 
     <footer class="main-footer">
         <div class="social-row">
